@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For k equal to two the added vertex gives a three-connected graph and three common vertices suffice.",
+      "clause": "source-claim",
+      "conclusion": "Subtracting the one added vertex from the common cycle vertices yields at least k common path vertices.",
+      "definitions": "The two global bounds respectively compare longest cycles and longest paths.",
+      "dependencies": "Closing a longest path at the new vertex gives a longest cycle since deletion recovers a path and an old cycle opens to a path.",
+      "hypotheses": "Smith's global assertion allows applying the cycle statement to the augmented graph at connectivity k plus one.",
+      "nonvacuity": "A triangle augmented by a universal vertex gives the complete graph of order four and the two cycles share the added vertex.",
+      "quantifiers": "The implication is outside both universal quantifiers over k and graphs.",
+      "scope_and_credit": "The page one observation credits Gutiérrez and Valqui. Their Theorem 3 gives the needed parameter shift.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "922fb58c5b019fd8dd630199f0b855e6b0a6618f0b7a0837c98ce3429bbd2e4a",
+  "repository": "lean4human/L4H-20261222-113525-A004-SmithConjectureImpliesHippchenConjecture",
+  "reviewer_operation": "site-review-C6MMv2hBQNpmQeySAbmRaQ5Rz40XpaiEQdSYkjEbmU8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The implication is outside both universal quantifiers over k and graphs. Smith's global assertion allows applying the cycle statement to the augmented graph at connectivity k plus one. The two global bounds respectively compare longest cycles and longest paths. Subtracting the one added vertex from the common cycle vertices yields at least k common path vertices.",
+  "source_digest": "2e37e1cecceda999a552a5c78e24f14934d3911fcd072523275bc710f1f342f5",
+  "target_id": "proposition"
+}
