@@ -9,5 +9,34 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-113525-A004-SmithConjectureImpliesHippchenConjecture",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "c613097b7c95f352d84f1a10ab9df468459c86d260a77be15daf9aede127620b",
+      "source": {
+        "revision": "56ff3c4cddd014a07961230de8e421e86fb75d53",
+        "path": "README.md",
+        "sha256": "2e37e1cecceda999a552a5c78e24f14934d3911fcd072523275bc710f1f342f5",
+        "authors": [
+          "Juan Gutiérrez",
+          "Christian Valqui"
+        ],
+        "locator": "Section 1, observation of Gutiérrez and Valqui, page 1",
+        "prior_credit": "Juan Gutiérrez and Christian Valqui proved the implication as Theorem 3 of On two conjectures about the intersection of longest paths and cycles, arXiv preprint 2310.03849 (2023), later published in Discrete Mathematics. Xingzhi Zhan cites it in Section 1 of arXiv preprint 2612.14683, version 1."
+      },
+      "reading": {
+        "en": {
+          "statement": "If any two longest cycles in every finite simple $k$-connected graph have at least $k$ common vertices for every integer $k\\ge 2$, then any two longest paths in every finite simple $k$-connected graph have at least $k$ common vertices for every integer $k\\ge 2$.",
+          "title": "Smith’s conjecture on longest cycles implies Hippchen’s conjecture on longest paths",
+          "value": "The implication lets progress on Smith’s conjecture transfer to Hippchen’s conjecture, so efforts can concentrate on longest cycles."
+        },
+        "zh": {
+          "statement": "若对每个整数 $k\\ge 2$，每个有限简单 $k$ 连通图中任意两条最长圈都至少有 $k$ 个公共顶点，则对每个整数 $k\\ge 2$，每个有限简单 $k$ 连通图中任意两条最长路也都至少有 $k$ 个公共顶点。",
+          "title": "史密斯最长圈猜想蕴含希普兴最长路猜想",
+          "value": "这一蕴含使史密斯猜想的进展可以直接转移到希普兴猜想，研究可以集中于最长圈。"
+        }
+      }
+    }
+  }
 }
