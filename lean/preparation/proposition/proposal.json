@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Smith’s conjecture implies Hippchen’s conjecture",
+      "id": "source-claim",
+      "lean_fragment": "ZhanLongest.SmithBound → ZhanLongest.HippchenBound",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-56ff3c4cddd014a07961230de8e421e86fb75d53",
+  "reading": {
+    "en": {
+      "contribution": "The Lean statement records the implication between the two conjectures, each quantified over every connectivity at least two.",
+      "credit": "Proved by Juan Gutiérrez and Christian Valqui. Cited by Xingzhi Zhan in arXiv preprint 2612.14683, version 1.",
+      "motivation": "Can a bound for two longest cycles be converted into the same bound for two longest paths?",
+      "statement": "If any two longest cycles in every finite simple $k$-connected graph have at least $k$ common vertices for every integer $k\\ge 2$, then any two longest paths in every finite simple $k$-connected graph have at least $k$ common vertices for every integer $k\\ge 2$.",
+      "title": "Smith’s conjecture on longest cycles implies Hippchen’s conjecture on longest paths"
+    },
+    "zh": {
+      "contribution": "Lean 命题陈述两个猜想之间的蕴含关系，两个猜想都对每个不小于二的连通度量化。",
+      "credit": "由胡安·古铁雷斯与克里斯蒂安·瓦尔基证明，詹兴致在 arXiv 预印本 2612.14683 第一版中引用。",
+      "motivation": "两条最长圈的公共顶点下界能否转化为两条最长路的同一下界？",
+      "statement": "若对每个整数 $k\\ge 2$，每个有限简单 $k$ 连通图中任意两条最长圈都至少有 $k$ 个公共顶点，则对每个整数 $k\\ge 2$，每个有限简单 $k$ 连通图中任意两条最长路也都至少有 $k$ 个公共顶点。",
+      "title": "史密斯最长圈猜想蕴含希普兴最长路猜想"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-113525-A004-SmithConjectureImpliesHippchenConjecture",
+  "review_scope": {
+    "boundary_cases": "The hypothesis is used at connectivity $k+1$ to obtain the conclusion at connectivity $k$. Joining a new vertex to every vertex of a $k$-connected graph gives a $(k+1)$-connected graph whose longest cycles are the longest paths of the original graph closed through the new vertex.",
+    "correspondence": {
+      "conclusion": "If any two longest cycles in every finite simple $k$-connected graph have at least $k$ common vertices for every integer $k\\ge 2$, then any two longest paths in every finite simple $k$-connected graph have at least $k$ common vertices for every integer $k\\ge 2$.",
+      "correspondence": "ZhanLongest.SmithBound states Smith’s conjecture and ZhanLongest.HippchenBound states Hippchen’s conjecture, each for all finite simple graphs on types with decidable equality and all connectivities at least two. The target is the implication between them, matching the source sentence about the two conjectures.",
+      "definitions": "ZhanLongest.IsKConnected requires more than k vertices and connectivity of the subgraph induced on the complement of every vertex set of size below k. ZhanLongest.IsDetour is a path walk whose length bounds the length of every path walk of the graph, and ZhanLongest.IsCummerbund is a cycle walk whose length bounds the length of every cycle walk. Common vertices are the intersection of the two support finsets.",
+      "hypotheses": "The hypothesis is the full Smith conjecture over all finite graphs and all connectivities at least two.",
+      "reviewer": "site-review-C6MMv2hBQNpmQeySAbmRaQ5Rz40XpaiEQdSYkjEbmU8",
+      "scope": "The implication between the full conjectures, as stated in the source sentence. The stronger parameterwise form of Gutiérrez and Valqui is recorded in the written-proof reference.",
+      "source_statement": "It was observed by Gutiérrez and Valqui [2] that Smith’s conjecture implies Hippchen’s conjecture."
+    },
+    "dependencies": "Uses Mathlib simple graphs, walks, paths, cycles, induced subgraphs and connectivity. Vertex connectivity is defined locally.",
+    "domains": "Graphs are finite and simple. A graph is $k$-connected when it has more than $k$ vertices and deleting any set of fewer than $k$ vertices leaves a connected graph. A detour is a path whose length is maximum among all paths of the graph, and a cummerbund is a cycle whose length is maximum among all cycles of the graph. Common vertices are counted once each.",
+    "nonvacuity": "Both sides quantify over a nonempty class of graphs, including complete graphs, so neither is vacuous. The implication is not a tautology of the definitions because it relates paths to cycles.",
+    "preparer": "site-publication-56ff3c4cddd014a07961230de8e421e86fb75d53",
+    "reviewer": "site-review-C6MMv2hBQNpmQeySAbmRaQ5Rz40XpaiEQdSYkjEbmU8",
+    "source_sha256": "2e37e1cecceda999a552a5c78e24f14934d3911fcd072523275bc710f1f342f5",
+    "target_digest": "c613097b7c95f352d84f1a10ab9df468459c86d260a77be15daf9aede127620b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Juan Gutiérrez",
+      "Christian Valqui"
+    ],
+    "locator": "Section 1, observation of Gutiérrez and Valqui, page 1",
+    "path": "README.md",
+    "prior_credit": "Juan Gutiérrez and Christian Valqui proved the implication as Theorem 3 of On two conjectures about the intersection of longest paths and cycles, arXiv preprint 2310.03849 (2023), later published in Discrete Mathematics. Xingzhi Zhan cites it in Section 1 of arXiv preprint 2612.14683, version 1.",
+    "revision": "56ff3c4cddd014a07961230de8e421e86fb75d53",
+    "sha256": "2e37e1cecceda999a552a5c78e24f14934d3911fcd072523275bc710f1f342f5"
+  },
+  "source_digest": "2e37e1cecceda999a552a5c78e24f14934d3911fcd072523275bc710f1f342f5",
+  "sources": {
+    "README.md": {
+      "sha256": "2e37e1cecceda999a552a5c78e24f14934d3911fcd072523275bc710f1f342f5"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Combinatorics.SimpleGraph.Paths\nimport Mathlib.Combinatorics.SimpleGraph.Maps\nimport Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected\n\n/-- A finite simple graph is `k`-connected when it has more than `k` vertices and stays\nconnected after deleting any set of fewer than `k` vertices. -/\ndef ZhanLongest.IsKConnected {V : Type} [Fintype V] (G : SimpleGraph V) (k : ℕ) : Prop :=\n  k < Fintype.card V ∧ ∀ S : Finset V, S.card < k → (G.induce ((↑S : Set V)ᶜ)).Connected\n\n/-- A detour is a path whose length is maximum among all paths of the graph. -/\ndef ZhanLongest.IsDetour {V : Type} {G : SimpleGraph V} {a b : V} (P : G.Walk a b) : Prop :=\n  P.IsPath ∧ ∀ (c d : V) (Q : G.Walk c d), Q.IsPath → Q.length ≤ P.length\n\n/-- A cummerbund is a cycle whose length is maximum among all cycles of the graph. -/\ndef ZhanLongest.IsCummerbund {V : Type} {G : SimpleGraph V} {v : V} (C : G.Walk v v) : Prop :=\n  C.IsCycle ∧ ∀ (u : V) (D : G.Walk u u), D.IsCycle → D.length ≤ C.length\n\n/-- Smith's bound: two longest cycles of a `k`-connected graph share at least `k` vertices,\nfor every `k ≥ 2`. -/\ndef ZhanLongest.SmithBound : Prop :=\n  ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) (k : ℕ),\n    2 ≤ k → ZhanLongest.IsKConnected G k →\n    ∀ (u v : V) (C₁ : G.Walk u u) (C₂ : G.Walk v v),\n      ZhanLongest.IsCummerbund C₁ → ZhanLongest.IsCummerbund C₂ →\n      k ≤ (C₁.support.toFinset ∩ C₂.support.toFinset).card\n\n/-- Hippchen's bound: two longest paths of a `k`-connected graph share at least `k` vertices,\nfor every `k ≥ 2`. -/\ndef ZhanLongest.HippchenBound : Prop :=\n  ∀ (V : Type) [Fintype V] [DecidableEq V] (G : SimpleGraph V) (k : ℕ),\n    2 ≤ k → ZhanLongest.IsKConnected G k →\n    ∀ (a b c d : V) (P₁ : G.Walk a b) (P₂ : G.Walk c d),\n      ZhanLongest.IsDetour P₁ → ZhanLongest.IsDetour P₂ →\n      k ≤ (P₁.support.toFinset ∩ P₂.support.toFinset).card\n\ndef wishpool_target_prop : Prop :=\n  ZhanLongest.SmithBound → ZhanLongest.HippchenBound\n",
+    "state": "preparing",
+    "target_digest": "c613097b7c95f352d84f1a10ab9df468459c86d260a77be15daf9aede127620b"
+  },
+  "target_id": "proposition"
+}
